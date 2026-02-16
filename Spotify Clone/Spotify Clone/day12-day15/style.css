@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200..1000&display=swap');
+
+body {
+    font-family: "Nunito Sans", sans-serif;
+    color: antiquewhite;
+    background-color: #000;
+    margin: 0;
+    padding: 0;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #121212;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1db954;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1ed760;
+}
+
+/* Header / Nav  */
+nav {
+    height: 10vh;
+    padding: 0 15px;
+}
+
+.logo {
+    margin-left: 15px;
+}
+
+/* Search Box */
+.searchBox {
+    background-color: rgba(31, 31, 31, 1);
+    padding: 5px 30px;
+    border-radius: 50px;
+}
+
+.searchInp {
+    background-color: transparent;
+    width: 50vh;
+    padding: 10px;
+    font-size: 15px;
+    color: white;
+    border: none;
+    border-right: 1px solid #7c7c7c;
+}
+
+.searchInp::placeholder {
+    font-size: 14px;
+}
+
+/*  Blocks  */
+.left-block {
+    height: 80vh;
+    width: 25vw;
+    background-color: rgba(31, 31, 31, 1);
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.right-block {
+    height: 80vh;
+    width: 75vw;
+    background-color: rgba(31, 31, 31, 1);
+    padding: 10px;
+    overflow-y: auto;
+}
+
+/*  Hover Effects  */
+.hover-change {
+    transition: background-color 0.2s ease;
+}
+
+.hover-change:hover {
+    background-color: #2d2d2d;
+}
+
+.hover-change-add {
+    transition: background-color 0.2s ease;
+}
+
+.hover-change-add:hover {
+    background-color: #3e3e3e;
+}
+
+.hover-text:hover {
+    color: rgb(214, 211, 211);
+}
+
+/* Button */
+.loginBtn {
+    border: none;
+    font-weight: 700;
+    border-radius: 50px;
+    font-size: 17px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+    position: relative;
+    padding: 20px;
+    height: 280px;
+    width: 200px;
+    background-color: rgb(26, 25, 25);
+    transition: background-color 0.4s ease;
+}
+
+.card:hover {
+    background-color: rgb(51, 51, 51);
+}
+
+.banner {
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+}
+
+/* Song Play Button */
+#songPlayBtn {
+    opacity: 0;
+    position: absolute;
+    bottom: 32%;
+    right: 10%;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover #songPlayBtn {
+    opacity: 1;
+}
+
+/* Player Section */
+.playSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: #2f2f2f;
+    border-radius: 50px;
+    height: 15vh;
+    width: 70vw;
+    margin: auto;
+}
+
+.songRange {
+    width: 65vw;
+}
+
+/* Time Info  */
+.time-info {
+    display: flex;
+    justify-content: space-between;
+    width: 65vw;
+    font-size: 12px;
+    color: gray;
+}
+
+/* Songs List  */
+#songsList {
+    list-style-type: none;
+    font-size: 20px;
+    padding: 0;
+}
+
+.songs {
+    padding: 15px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.songs:hover {
+    background-color: #2d2d2d;
+}
+
+/* Volume Panel */
+.volume-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.volume-panel {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #181818;
+    padding: 8px;
+    border-radius: 8px;
+    display: none;
+}
+
+.volume-container:hover .volume-panel {
+    display: block;
+}
+
+#volumeSlider {
+    width: 80px;
+    accent-color: #1db954;
+}
+
+/*Responsive  */
+@media (max-width: 900px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    .left-block,
+    .right-block {
+        width: 100%;
+        height: auto;
+    }
+
+    .playSection {
+        width: 95%;
+        border-radius: 20px;
+    }
+
+    .songRange,
+    .time-info {
+        width: 90%;
+    }
+
+    .searchInp {
+        width: 100%;
+        border-right: none;
+    }
+
+    nav {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .rightPanel {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
